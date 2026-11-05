@@ -11,9 +11,9 @@
                 <button
                     type="object"
                     name="action_open_quants"
-                    invisible="type not in ['consu']"
+                    invisible="not is_storable"
                     class="oe_stat_button"
-                    icon="fa-building-o"
+                    icon="inventory_2"
                 >
                     <div class="o_field_widget o_stat_info">
                         <span class="o_stat_value d-flex gap-1">

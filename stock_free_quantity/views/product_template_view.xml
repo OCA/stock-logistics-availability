@@ -14,9 +14,9 @@
                 <button
                     type="object"
                     name="action_open_quants"
-                    invisible="type not in ['consu']"
+                    invisible="not is_storable"
                     class="oe_stat_button"
-                    icon="fa-building-o"
+                    icon="inventory_2"
                 >
                     <div class="o_field_widget o_stat_info">
                         <span class="o_stat_value d-flex gap-1">
@@ -32,17 +32,23 @@
 
     <record id="product_template_kanban_free_qty_view" model="ir.ui.view">
         <field name="model">product.template</field>
-        <field name="inherit_id" ref="product.product_template_kanban_view" />
-        <field name="priority" eval="15" />
+        <field name="inherit_id" ref="stock.product_template_kanban_stock_view" />
         <field name="arch" type="xml">
-            <xpath expr="//field[@name='list_price']" position="after">
-                <div invisible="type != ('consu')">Free: <field
-                    name="free_qty"
-                /> <field name="uom_id" /></div>
+            <xpath expr="//main" position="inside">
+                <div
+                    t-if="record.is_storable.raw_value"
+                    class="d-flex gap-1 align-items-baseline"
+                    groups="stock.group_stock_user"
+                >
+                    <strong>
+                        <field name="free_qty" digits="[16, 0]" />
+                    </strong>
+                    <field name="uom_id" groups="uom.group_uom" />
+                    <span class="text-muted">Free</span>
+                </div>
             </xpath>
         </field>
     </record>
-
     <record id="view_stock_product_template_free_qty_tree" model="ir.ui.view">
         <field name="model">product.template</field>
         <field name="inherit_id" ref="stock.view_stock_product_template_tree" />
@@ -50,26 +56,9 @@
             <field name="qty_available" position="after">
                 <field
                     name="free_qty"
-                    invisible="type != ('consu')"
+                    invisible="not is_storable"
                     optional="show"
                     decoration-danger="free_qty &lt; 0"
-                    decoration-bf="1"
-                />
-            </field>
-        </field>
-    </record>
-
-    <record id="view_stock_product_product_free_qty_tree" model="ir.ui.view">
-        <field name="model">product.product</field>
-        <field name="inherit_id" ref="stock.view_stock_product_tree" />
-        <field name="arch" type="xml">
-            <field name="qty_available" position="after">
-                <field
-                    name="free_qty"
-                    invisible="type != ('consu')"
-                    optional="show"
-                    decoration-danger="free_qty &lt; 0"
-                    decoration-warning="free_qty == 0"
                     decoration-bf="1"
                 />
             </field>
