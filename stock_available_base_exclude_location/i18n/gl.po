@@ -6,50 +6,65 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 00:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: stock_available_base_exclude_location
 #: model:ir.model.fields,field_description:stock_available_base_exclude_location.field_stock_exclude_location_mixin__stock_excluded_location_domain_char
+#, fuzzy
 msgid "Domain to filter locations"
-msgstr ""
+msgstr "Dominio para filtrar localizacións"
 
 #. module: stock_available_base_exclude_location
 #: model:ir.model.fields,help:stock_available_base_exclude_location.field_stock_exclude_location_mixin__stock_excluded_location_ids
+#, fuzzy
 msgid ""
 "Fill in this field to exclude locations for product availablequantities."
 msgstr ""
+"Encha este campo para excluír localizacións das cantidades dispoñibles do "
+"produto."
 
 #. module: stock_available_base_exclude_location
 #: model:ir.model.fields,help:stock_available_base_exclude_location.field_stock_exclude_location_mixin__stock_excluded_location_domain
 #: model:ir.model.fields,help:stock_available_base_exclude_location.field_stock_exclude_location_mixin__stock_excluded_location_domain_char
+#, fuzzy
 msgid ""
 "Fill in this with the domain you want to exclude locations for product "
 "available quantities"
 msgstr ""
+"Encha este campo co dominio que quere excluír para as cantidades dispoñibles "
+"do produto"
 
 #. module: stock_available_base_exclude_location
 #: model:ir.model,name:stock_available_base_exclude_location.model_product_product
+#, fuzzy
 msgid "Product Variant"
-msgstr ""
+msgstr "Variante de produto"
 
 #. module: stock_available_base_exclude_location
 #: model:ir.model.fields,field_description:stock_available_base_exclude_location.field_stock_exclude_location_mixin__stock_excluded_location_domain
+#, fuzzy
 msgid "Stock Excluded Location Domain"
-msgstr ""
+msgstr "Dominio de localizacións excluídas de existencias"
 
 #. module: stock_available_base_exclude_location
 #: model:ir.model.fields,field_description:stock_available_base_exclude_location.field_stock_exclude_location_mixin__stock_excluded_location_ids
+#, fuzzy
 msgid "Stock Excluded Locations"
-msgstr ""
+msgstr "Localizacións excluídas de existencias"
 
 #. module: stock_available_base_exclude_location
 #: model:ir.model,name:stock_available_base_exclude_location.model_stock_exclude_location_mixin
+#, fuzzy
 msgid ""
 "technical base module to allow defining excluded locations on an Odoo model"
 msgstr ""
+"módulo base técnico para permitir definir localizacións excluídas nun modelo "
+"de Odoo"
